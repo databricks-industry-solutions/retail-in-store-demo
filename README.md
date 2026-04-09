@@ -66,15 +66,16 @@ retail-in-store-demo/
 
 ## Installation Guidelines
 
-1. Clone the project into your Databricks Workspace
-2. Open the Asset Bundle Editor in the Databricks UI
-3. Click "Deploy" to provision Lakebase, jobs, and the app
-4. Navigate to the Deployments tab and run the **seed-lakebase** job to populate demo data
-5. Run the **setup-genie-space** job to configure AI-powered natural language querying
-6. In the app settings, add a Genie space resource with key `genie-space` and permission "Can run"
-7. Start the app from the Deployments tab
+First, create a Databricks profile with the [Databricks CLI](https://docs.databricks.com/aws/en/dev-tools/cli/):
 
-### CLI Deployment
+```bash
+databricks auth login
+
+# After following the steps, check if your profile is there using:
+databricks auth profiles
+```
+
+Then, deploy and run the Databricks App and the jobs with the following five steps:
 
 ```bash
 # 1. Deploy the bundle (provisions Lakebase, jobs, and app)
