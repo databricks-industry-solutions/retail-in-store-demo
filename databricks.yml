@@ -10,7 +10,7 @@ sync:
 
 artifacts:
   default:
-    build: uv run python -m apx build
+    build: mkdir -p .build && uv run python -m apx build
 
 resources:
   postgres_projects:
