@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 100" width="360" height="100">
+  <!-- Pharmacy cross icon -->
+  <g transform="translate(10, 10)">
+    <rect x="28" y="8" width="24" height="64" rx="4" fill="#2D6A4F"/>
+    <rect x="8" y="28" width="64" height="24" rx="4" fill="#2D6A4F"/>
+    <circle cx="40" cy="40" r="38" stroke="#2D6A4F" stroke-width="4" fill="none"/>
+  </g>
+  <!-- Text -->
+  <text x="105" y="42" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#1B4332">Databricks</text>
+  <text x="105" y="72" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="500" fill="#2D6A4F">Pharmacy</text>
+</svg>

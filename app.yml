@@ -1,0 +1,1 @@
+command: ["uvicorn", "retail_in_store_demo.backend.app:app", "--workers", "2"]

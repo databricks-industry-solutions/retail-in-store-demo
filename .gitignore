@@ -1,27 +1,47 @@
-# Databricks Asset Bundle files
-.databricks/
-
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Python
+# Python-generated files
 __pycache__/
-*.py[cod]
-*$py.class
-*.egg-info/
-dist/
+*.py[oc]
 build/
+dist/
+wheels/
+*.egg-info
 
-# Jupyter Notebook checkpoints
-.ipynb_checkpoints/
+# Virtual environments
+.venv
 
-# Environment files
+# version file
+src/retail_in_store_demo/_version.py
+
+# metadata file
+src/retail_in_store_demo/_metadata.py
+
+# auto-generated type stubs
+*.pyi
+
+# build files
+dist
+
+# js-related
+node_modules/
+.tanstack
+
+# env files
 .env
-.env.local 
+.env.local
+.env.*
+!.env.example
+
+# mac
+.DS_Store
+
+# DABs 
+.databricks
+
+# apx
+.apx/
+
+# build output
+.build/
+
+# UI dist folder
+src/retail_in_store_demo/__dist__/
