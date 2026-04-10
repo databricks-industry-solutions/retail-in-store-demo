@@ -138,7 +138,7 @@ function themeToBrandConfig(theme: ThemeConfig): BrandConfig {
 		name: theme.name,
 		logoSrc: theme.logoUrl,
 		logoWhiteSrc: theme.logoUrl,
-		faviconSrc: '/pharmacy_favicon.svg',
+		faviconSrc: theme.logoUrl || '/pharmacy_favicon.svg',
 		pageTitle: `${theme.name} | Store Advisor`,
 		storeUrl: null,
 		folderUrl: null,
